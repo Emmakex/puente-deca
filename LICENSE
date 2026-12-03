@@ -1,0 +1,35 @@
+DeCA Transporte (Puente DeCA) — Repository Licensing Notice
+
+Copyright (c) 2026 Eduardo Yauri
+
+1. Reserved rights
+
+Except as expressly stated below or in an applicable component-specific license,
+all rights in the original project material owned by Eduardo Yauri are reserved.
+No general permission to reproduce, modify, distribute, sublicense or commercially
+exploit that material is granted by this notice. Use of the commercial service or
+licensed software is governed by the applicable agreement with the rights holder.
+This notice does not restrict rights granted by law or by an existing valid license.
+
+2. WooCommerce connector
+
+The existing GNU General Public License declaration (GPL-2.0-or-later) for the
+WooCommerce connector in connectors/woocommerce/ is preserved. Materials covered
+by that license remain available under its terms, without additional restrictions
+from this notice. The GNU GPL version 2 text is available at:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+3. Third-party materials and other licenses
+
+Third-party software, dependencies, fonts, assets and contributions are subject
+to their respective applicable licenses and copyright notices. Their rights
+holders retain their rights. Component-specific licenses and previously granted
+rights take precedence over this notice within their applicable scope. Nothing
+in this notice claims ownership of third-party material or withdraws rights
+already granted under an applicable license.
+
+4. Commercial licensing
+
+Separate permissions for material owned by Eduardo Yauri may be granted in
+writing by the rights holder. Access to Kairoseth Cargo services is separate
+from the licensing of any source code or connector.
