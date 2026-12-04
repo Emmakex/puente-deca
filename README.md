@@ -1,5 +1,14 @@
 # DeCA Transporte
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** Electronic transport control documentation, integrations and APIs.
+>
+> **ES:** Documentación electrónica de control administrativo de transporte, integraciones y API.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 Repositorio de producto para generar y conservar el **Documento Electrónico de Control Administrativo (DeCA)** con el menor número posible de piezas.
 
 > **Regla del proyecto:** producto primero. El contrato de alcance, oferta comercial, Definition of Done y orden de trabajo está fijado en [`docs/PRODUCT_FOCUS.md`](docs/PRODUCT_FOCUS.md). Si una tarea no mejora el producto actual o responde a una necesidad real, no bloquea y se pospone.
