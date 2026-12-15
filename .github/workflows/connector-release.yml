@@ -42,7 +42,7 @@ jobs:
         run: sha256sum --check dist/SHA256SUMS
 
       - name: Upload release bundle
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: puente-deca-connectors-${{ github.ref_name }}
           path: |
