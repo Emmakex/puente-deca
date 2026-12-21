@@ -25,7 +25,7 @@
     "audit:security": "npm audit --omit=dev --audit-level=high"
   },
   "dependencies": {
-    "read-excel-file": "9.3.10",
+    "read-excel-file": "9.3.29",
     "mongodb": "7.10.0",
     "qrcode": "1.5.4",
     "pdf-lib": "1.17.1",
